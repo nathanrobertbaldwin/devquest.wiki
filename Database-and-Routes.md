@@ -1,0 +1,1 @@
+![](https://devquest.s3.us-east-2.amazonaws.com/database_schema.JPG)
