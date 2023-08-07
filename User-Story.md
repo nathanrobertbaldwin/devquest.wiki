@@ -22,6 +22,8 @@
 * After a User starts a new game, they will be greeted with the Create Character feature. Once they create a character, they will begin the game.
 * A game will consist of ten levels. For the first four levels, Users will face "encounters." Each encounter the User will do battle against "monsters", i.e. common issues facing full-stack software engineers, for example, "Create a Feature" or "Squash a bug." For the final stage, the User will have to battle the final boss, the "Capstone Project"
 * These monsters will be represented like traditional monsters in games, with stats and a few moves they choose at random.
+* If the User loses all HP, or they fail to complete the game in a specific number of turns, they will lose.
+* If they complete all five stages before the turn counter runs out, they will win the game.
 
 5. ### Save Game
 
