@@ -1,6 +1,6 @@
 # DevQuest Wiki
 
-## ========= User Story =========
+## User Story
 
 ### Landing Page
 * All users will be sent to a landing page.
@@ -32,7 +32,7 @@
 
 A Player can choose to exit the game from the game menu modal. They will be warned with a message that "All unsaved data will be lost" and prompted to save.
 
-## ========= Style =========
+## Style
 
 * Tongue-in-cheek.
 * Plenty of programming memes.
