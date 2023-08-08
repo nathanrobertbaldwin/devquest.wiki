@@ -46,6 +46,7 @@
 * A user's game state will be updated locally with each change.
 * The game will automatically save to server storage after each encounter, or when the user chooses to save their game from the menu.
 * When a user chooses to log off, their current game state will stored on the server.
+* A user can have up to three saved games. Saved games can be managed from the User's account panel.
 * A user will be able to load their most recent game.
 
 ### Exiting The Game
