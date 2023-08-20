@@ -1,6 +1,6 @@
-TECHNOLOGY STACK
+# TECHNOLOGY STACK
 
-Backend: 
+## Backend: 
 
 alembic==1.9.2
 click==8.1.3
@@ -24,7 +24,7 @@ sqlalchemy==1.4.46
 werkzeug==2.2.2
 wtforms==3.0.1
 
-Frontend: 
+## Frontend: 
 
 lodash: "^4.17.21"
 react: "^17.0.2",
