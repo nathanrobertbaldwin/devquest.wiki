@@ -36,5 +36,3 @@
 * When a User chooses to log off, their current game state will be stored on the server.
 * A User can have up to three saved games. Saved games can be managed from the User's account panel.
 * A User will be able to load their most recent game.
-
-### Feature: Some Additional Feature for after Capstone
