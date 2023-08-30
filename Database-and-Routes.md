@@ -18,6 +18,17 @@ POST /api/auth/signup: Creates a new user and logs them in.
 
 GET /api/auth/unauthorized: Returns unauthorized JSON when flask-login authentication fails.
 
+### User Routes
+
+GET /api/users/: Query for all users and returns them in a list of user dictionaries.
+
+GET /api/users/<int:id>: Query for a user by id and returns that user in a dictionary.
+### User Data Routes 
+
+POST /api/userdata/saves: Create a users save file.
+
+
+
 ### Characters Routes
 
 POST /api/characters: Create a new character, apply character attacks, and create character save file.
@@ -57,9 +68,3 @@ POST /api/monstertemplates/: Create a new monster template.
 DELETE /api/monstertemplates/<int:id>: Delete a monster template.
 
 PUT /api/monstertemplates/<int:monsterId>: Edit an existing monster's template info.
-
-POST /api/userdata/saves: Create a users save file.
-
-GET /api/users/: Query for all users and returns them in a list of user dictionaries.
-
-GET /api/users/<int:id>: Query for a user by id and returns that user in a dictionary.
