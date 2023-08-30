@@ -4,52 +4,62 @@
 
 ## Routes
 
-/: "GET" - This route will direct to the public directory in our react builds in the production environment for favicon or index.html requests.
+Get "/": Gets the public directory.
+
+### Auth Routes 
+
+GET "/api/auth/": Authenticates a user.
+
+POST /api/auth/login: Logs a user in.
+
+GET /api/auth/logout: Logs a user out.
+
+POST /api/auth/signup: Creates a new user and logs them in.
+
+GET /api/auth/unauthorized: Returns unauthorized JSON when flask-login authentication fails.
+
+### Characters Routes
+
+POST /api/characters: Create a new character, apply character attacks, and create character save file.
  
-/api/auth/: "GET" - Authenticates a user.
+GET /api/characters/<charId>: Query for a specific character by id.
 
-/api/auth/login: "POST" - Logs a user in.
-
-/api/auth/logout: "GET" - Logs a user out.
-
-/api/auth/signup: "POST" - Creates a new user and logs them in.
-
-/api/auth/unauthorized: "GET" - Returns unauthorized JSON when flask-login authentication fails.
-
-/api/characters: "POST" - Create a new character, apply character attacks, and create character save file.
+DELETE /api/characters/<int:charId>: Delete a character and its save data.
  
-/api/characters/<charId>: "GET" - Query for a specific character by id.
+PUT /api/characters/<int:charId>/energy: Update character's current energy by character id.
 
-/api/characters/<int:charId>: "DELETE" - Delete a character and its save data.
+PUT /api/characters/<int:charId>/sanity: Update character sanity by character id.
+
+DELETE /api/characters/api/inventory/<int:itemId>/drop": Remove an item from a character's inventory.
  
-/api/characters/<int:charId>/energy: "PUT" - Character has used an attack or rested. Update character's current energy by charId.
+PUT /api/characters/inventory/<int:itemId>: Toggle the equip status for an item in a character's inventory.
 
-/api/characters/<int:charId>/sanity: "PUT" - Monster has dealt sanity damage to character. Update character sanity.
-
-/api/characters/api/inventory/<int:itemId>/drop": "DELETE" - Remove an item from a character's inventory.
+### Equipment Routes
  
-/api/characters/inventory/<int:itemId>: "PUT": - Toggle the equip status for an item in a character's inventory.
+POST /api/equipment/: Create a new equipment.
 
-/api/docs: "GET" - Returns all API routes and their doc strings.
+DELETE /api/equipment/<int:id>: Delete an equipment.
+
+PUT /api/equipment/<int:itemId>: Edit existing equipment by id.
+
+### Game Data Routes
  
-/api/equipment/: "POST" - Create a new equipment.
+GET /api/gamedata/: Query for all game data.
 
-/api/equipment/<int:id>: "DELETE" - Delete an equipment.
+### Monster Routes
 
-/api/equipment/<int:itemId>: "PUT" - Edit existing equipment by id.
- 
-/api/gamedata/: "GET" - Query for all game data.
+POST /api/monster/: Create a new monster.
 
-/api/monster/: "PUT" - Edit the current monster's hp.
+PUT /api/monster/: Edit the current monster's hp.
   
-/api/monstertemplates/: "POST" - Post a monster the monster template table.
+POST /api/monstertemplates/: Create a new monster template.
 
-/api/monstertemplates/<int:id>: "DELETE" - Delete a monster template.
+DELETE /api/monstertemplates/<int:id>: Delete a monster template.
 
-/api/monstertemplates/<int:monsterId>: "PUT" - Edit an existing monster's template info.
+PUT /api/monstertemplates/<int:monsterId>: Edit an existing monster's template info.
 
-/api/userdata/saves: "POST" - Create a users save file.
+POST /api/userdata/saves: Create a users save file.
 
-/api/users/: "GET" - Query for all users and returns them in a list of user dictionaries.`
+GET /api/users/: Query for all users and returns them in a list of user dictionaries.
 
-/api/users/<int:id> "GET" - Query for a user by id and returns that user in a dictionary.
+GET /api/users/<int:id>: Query for a user by id and returns that user in a dictionary.
