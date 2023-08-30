@@ -4,11 +4,11 @@
 
 ## Routes
 
-Get "/": Gets the public directory.
+Get /: Gets the public directory.
 
 ### Auth Routes 
 
-GET "/api/auth/": Authenticates a user.
+GET /api/auth/: Authenticates a user.
 
 POST /api/auth/login: Logs a user in.
 
@@ -23,11 +23,12 @@ GET /api/auth/unauthorized: Returns unauthorized JSON when flask-login authentic
 GET /api/users/: Query for all users and returns them in a list of user dictionaries.
 
 GET /api/users/<int:id>: Query for a user by id and returns that user in a dictionary.
+
 ### User Data Routes 
 
+GET /api/userdata/saves: Get all saves for a user.
+
 POST /api/userdata/saves: Create a users save file.
-
-
 
 ### Characters Routes
 
@@ -62,6 +63,8 @@ GET /api/gamedata/: Query for all game data.
 POST /api/monster/: Create a new monster.
 
 PUT /api/monster/: Edit the current monster's hp.
+
+### Monster Template Routes
   
 POST /api/monstertemplates/: Create a new monster template.
 
