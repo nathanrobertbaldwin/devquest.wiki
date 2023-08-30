@@ -8,9 +8,11 @@
 
 3. Create a .flaskenv file and insert the following environmental variables:
 
-`FLASK_APP=app
+`FLASK_APP=app`
 
-4. From the root directory, and run the following command in the terminal: pipenv install -r requirements.txt
+4. From the root directory, and run the following command in the terminal: 
+
+`pipenv install -r requirements.txt`
 
 5. Still in the root directory, run the following commands in the terminal:
 
