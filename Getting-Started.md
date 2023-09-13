@@ -10,7 +10,7 @@
 
 `FLASK_APP=app`
 
-4. From the root directory, and run the following command in the terminal: 
+4. From the root directory, run the following command in the terminal: 
 
 `pipenv install -r requirements.txt`
 
